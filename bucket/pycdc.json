@@ -1,28 +1,28 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "description": "Python bytecode (.pyc/.pyo) decompiler and disassembler supporting Python 2.0-3.15 (CPython, PyPy and others)",
   "homepage": "https://github.com/ejfkdev/pycdc",
   "license": "MIT",
   "architecture": {
     "64bit": {
       "url": [
-        "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdc-x86_64-windows.exe#/pycdc.exe",
-        "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdas-x86_64-windows.exe#/pycdas.exe"
+        "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdc-x86_64-windows.exe#/pycdc.exe",
+        "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdas-x86_64-windows.exe#/pycdas.exe"
       ],
       "hash": [
-        "999652c80300a50006fb236ad1e2f0bd8b5cfcc655a3aebf36e995b0f12c3840",
-        "2d02a719bea95aba109522033dba3aadbb2ce6bef81a7f08b6edad0c5b5d0cd4"
+        "8b01317cf4a8d098d65dacd38aecdcdd814b69481fec681da7b79575118e1645",
+        "bd584a00b4b9f1c0cb05939b5fb92a11c07cc567fcb34b901fe5b70f8fcd2496"
       ]
     },
     "arm64": {
       "url": [
-        "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdc-aarch64-windows.exe#/pycdc.exe",
-        "https://github.com/ejfkdev/pycdc/releases/download/v0.8.3/pycdas-aarch64-windows.exe#/pycdas.exe"
+        "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdc-aarch64-windows.exe#/pycdc.exe",
+        "https://github.com/ejfkdev/pycdc/releases/download/v0.8.4/pycdas-aarch64-windows.exe#/pycdas.exe"
       ],
       "hash": [
-        "3be567b88541a3f734c9030a637e3a4c381d211eaef0713ff93ba6abfe603535",
-        "7fd83d617a63381deef20eb51ceb8fac29ac1846c12abef603cbf8fe897e29ed"
+        "dedbcad191da24ed372128d48a35e932f7c2e7b1d8b299e965fddc00d07de2f1",
+        "95f52eb7f3a7cee5868f974d572f1de7a942709d983cc9729c9c4dd1a6beba6f"
       ]
     }
   },
