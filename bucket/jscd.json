@@ -1,17 +1,17 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "Reverse bytenode-compiled .jsc (V8 code cache) back to JavaScript",
   "homepage": "https://github.com/ejfkdev/jscd",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-windows-amd64.exe#/jscd.exe",
-      "hash": "638694cff02b6bbbf5e850f5026002c0db8cded590a7b51321eb311bc691595f"
+      "url": "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-windows-amd64.exe#/jscd.exe",
+      "hash": "9191c2ab35e0e04e689bea4ecdba0d6a3cbd820320b4ab5c04ee3f4256fa5ae1"
     },
     "arm64": {
-      "url": "https://github.com/ejfkdev/jscd/releases/download/v0.3.4/jscd-v0.3.4-windows-arm64.exe#/jscd.exe",
-      "hash": "5280a8934079e7d25efa0612cbbf2ac1cffd42044d8687f5f4edd592eb4645d3"
+      "url": "https://github.com/ejfkdev/jscd/releases/download/v0.3.5/jscd-v0.3.5-windows-arm64.exe#/jscd.exe",
+      "hash": "36cd5a8dc943f93e88f78f1d12d897fc228d0663d641d45765303cd83b92185d"
     }
   },
   "bin": "jscd.exe",
