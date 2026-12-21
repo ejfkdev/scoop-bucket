@@ -1,17 +1,17 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "0.1.17",
+  "version": "0.1.18",
   "description": "Dart AOT snapshot export for reverse engineering (IDA / radare2 / Frida) with a pseudocode decompiler",
   "homepage": "https://github.com/ejfkdev/dae",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/ejfkdev/dae/releases/download/v0.1.17/dae-Windows-x64.exe#/dae.exe",
-      "hash": "82643f7f7ce90c7144d0af67ed452b46ff554001df07b10d17257051e650294e"
+      "url": "https://github.com/ejfkdev/dae/releases/download/v0.1.18/dae-Windows-x64.exe#/dae.exe",
+      "hash": "537928aaef0a429baf31889ecf08bdfa9bd45ea04744ac80003dd6398acf39c4"
     },
     "arm64": {
-      "url": "https://github.com/ejfkdev/dae/releases/download/v0.1.17/dae-Windows-arm64.exe#/dae.exe",
-      "hash": "8ca72da2dfc9e7e4a4a6a9cb21a8d1a30c71889eebd203892a24c224657fed2e"
+      "url": "https://github.com/ejfkdev/dae/releases/download/v0.1.18/dae-Windows-arm64.exe#/dae.exe",
+      "hash": "ad4e29fc6851ae6ef2337d9725c55373143cb03e3bc728aa3ee55409e34d8df6"
     }
   },
   "bin": "dae.exe",
